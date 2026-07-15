@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5em;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.home {
+    height: 100vh;
+    /* width: 100vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    text-align: center;
+    padding-top: 15em;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Sections */
+section {
+    padding: 80px 50px;
+}
+.projects{
+    background-color: blueviolet;
+    padding-top: 15em;
+    height: 100vh;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    
+}
+
+.projects-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+/* .contact{
+    background-color: aqua;
+    padding-top: 15em;
+    height: 100vh; */
+    /* width: 100vh; */
+
+.about{
+    height: 100vh;
+    background-color: darkgoldenrod;
+    padding-top: 15em;
+}
+.contact-section{
+    background-color: aliceblue;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contact-section h2{
+    color: black;
+    margin: 0 auto;
+    text-align: left;
+}
+.form-group{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.form-group label{
+    color: aqua;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.form-group input,.form-group textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+.submit-btn{
+    background-color: beige;
+    color: darksalmon;
+    border: 2px solid gray;
+    padding: 12px 30px;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+}
+.submit-btn:hover{
+    background-color: crimson;
+    color: darkgreen;
+}
